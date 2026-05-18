@@ -88,6 +88,11 @@ const config: Config = {
           ],
         },
         {
+          to: '/api-reference',
+          label: 'API Reference',
+          position: 'left',
+        },
+        {
           href: 'https://github.com/trozz/pixieset-api-docs',
           label: 'GitHub',
           position: 'right',
